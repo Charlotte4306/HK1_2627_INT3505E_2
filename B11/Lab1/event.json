@@ -1,0 +1,12 @@
+{
+  "id": "evt_payment_paid_001",
+  "type": "payment.paid",
+  "created_at": "2026-12-08T08:00:00Z",
+  "data": {
+    "payment_id": "pay_001",
+    "merchant_id": "merchant_001",
+    "amount": 150000,
+    "currency": "VND",
+    "status": "paid"
+  }
+}
