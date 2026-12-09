@@ -6,3 +6,6 @@ __pycache__/
 *.pyc
 instance/
 .pytest_cache/
+build/
+dist/
+*.egg-info/
